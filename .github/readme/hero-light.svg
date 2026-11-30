@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="MedX: A medication app that identifies drugs from their barcodes with OpenFDA and flags interactions between them with Gemini.">
+<style>
+.ink{fill:#1f2328} .muted{fill:#59636e} .acc{fill:#0d47a1}
+.serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif} .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.fade{animation:fade .9s ease-out both} .up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.draw{stroke-dasharray:1000;animation:draw 2.4s ease-out both}
+.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes draw{from{stroke-dashoffset:1000}}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.35)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#d8dee4"/></pattern></defs>
+<rect width="1200" height="340" rx="16" fill="#ffffff"/>
+<rect x="600" width="600" height="340" rx="16" fill="url(#dots)" opacity=".8"/>
+<rect x=".5" y=".5" width="1199" height="339" rx="16" fill="none" stroke="#d8dee4"/>
+<text x="56" y="82" class="mono acc up" font-size="13" font-weight="700" letter-spacing="2.2">HACKLYTICS 2025 · 2ND IN HEALTHCARE TRACK</text>
+<text x="52" y="152" class="serif ink up" font-size="64" font-weight="700" style="animation-delay:.12s">MedX</text>
+<rect x="56" y="170" width="72" height="4" rx="2" fill="#0d47a1" class="up" style="animation-delay:.25s"/>
+<text x="56" y="205" class="sans ink up" font-size="21" style="animation-delay:0.35s">A medication app that identifies drugs from</text><text x="56" y="235" class="sans ink up" font-size="21" style="animation-delay:0.43s">their barcodes with OpenFDA and flags</text><text x="56" y="265" class="sans ink up" font-size="21" style="animation-delay:0.51s">interactions between them with Gemini.</text>
+<text x="56" y="306" class="mono muted fade" font-size="12" style="animation-delay:.8s">React Native · Expo · Firebase · team of 4</text>
+<g transform="translate(640,40)"><g class="up" style="animation-delay:0.00s"><rect x="0" y="0.0" width="520" height="38" rx="8" fill="#f6f8fa" stroke="#d8dee4"/><rect x="0" y="0.0" width="4" height="38" rx="2" fill="#0d47a1"/><text x="16" y="24.0" class="mono ink" font-size="14" font-weight="600">scan barcode</text><text x="506" y="24.0" text-anchor="end" class="mono muted" font-size="12">expo-camera</text></g><line x1="260.0" y1="38.0" x2="260.0" y2="55.5" stroke="#0d47a1" stroke-width="2" class="flow"/><circle r="4" fill="#0d47a1"><animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite" path="M260.0,38.0 L260.0,55.5"/></circle><g class="up" style="animation-delay:0.15s"><rect x="0" y="55.5" width="520" height="38" rx="8" fill="#f6f8fa" stroke="#d8dee4"/><rect x="0" y="55.5" width="4" height="38" rx="2" fill="#0d47a1"/><text x="16" y="79.5" class="mono ink" font-size="14" font-weight="600">barcode → NDC</text><text x="506" y="79.5" text-anchor="end" class="mono muted" font-size="12">4-4, then 5-3</text></g><line x1="260.0" y1="93.5" x2="260.0" y2="111.0" stroke="#0d47a1" stroke-width="2" class="flow"/><circle r="4" fill="#0d47a1"><animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M260.0,93.5 L260.0,111.0"/></circle><g class="up" style="animation-delay:0.30s"><rect x="0" y="111.0" width="520" height="38" rx="8" fill="#f6f8fa" stroke="#d8dee4"/><rect x="0" y="111.0" width="4" height="38" rx="2" fill="#0d47a1"/><text x="16" y="135.0" class="mono ink" font-size="14" font-weight="600">identify drug</text><text x="506" y="135.0" text-anchor="end" class="mono muted" font-size="12">OpenFDA ndc.json</text></g><line x1="260.0" y1="149.0" x2="260.0" y2="166.5" stroke="#0d47a1" stroke-width="2" class="flow"/><circle r="4" fill="#0d47a1"><animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M260.0,149.0 L260.0,166.5"/></circle><g class="up" style="animation-delay:0.45s"><rect x="0" y="166.5" width="520" height="38" rx="8" fill="#f6f8fa" stroke="#d8dee4"/><rect x="0" y="166.5" width="4" height="38" rx="2" fill="#0d47a1"/><text x="16" y="190.5" class="mono ink" font-size="14" font-weight="600">check interactions</text><text x="506" y="190.5" text-anchor="end" class="mono muted" font-size="12">Gemini → JSON</text></g><line x1="260.0" y1="204.5" x2="260.0" y2="222.0" stroke="#0d47a1" stroke-width="2" class="flow"/><circle r="4" fill="#0d47a1"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" path="M260.0,204.5 L260.0,222.0"/></circle><g class="up" style="animation-delay:0.60s"><rect x="0" y="222.0" width="520" height="38" rx="8" fill="#f6f8fa" stroke="#d8dee4"/><rect x="0" y="222.0" width="4" height="38" rx="2" fill="#0d47a1"/><text x="16" y="246.0" class="mono ink" font-size="14" font-weight="600">validate + show</text><text x="506" y="246.0" text-anchor="end" class="mono muted" font-size="12">HIGH · MODERATE · LOW</text></g></g>
+</svg>
